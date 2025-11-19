@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZONA_DIGITALARG</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .menu-icon {
+            font-size: 26px;
+            cursor: pointer;
+        }
+        .container {
+            padding: 20px;
+        }
+
+        .catalogo-title {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .categorias {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+        }
+
+        .categoria-card {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .stock-box {
+            margin-top: 30px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .referencias {
+            margin-top: 30px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .ref-item {
+            background: #eaeaea;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="menu-icon">⋮</div>
+        <div class="logo">ZONA_DIGITALARG</div>
+    </header>
+
+    <div class="container">
+        <h2 class="catalogo-title">Catálogo por Categorías</h2>
+
+        <div class="categorias">
+            <div class="categoria-card">Acción</div>
+            <div class="categoria-card">Aventura</div>
+            <div class="categoria-card">Deportes</div>
+            <div class="categoria-card">Shooter</div>
+            <div class="categoria-card">Supervivencia</div>
+            <div class="categoria-card">Simulación</div>
+        </div>
+
+        <div class="stock-box">
+            <h3>Stock Disponible</h3>
+            <p>Aquí podés colocar los juegos disponibles en el momento.</p>
+        </div>
+
+        <div class="referencias">
+            <h3>Referencias</h3>
+            <div class="ref-item">Ejemplo: "Muy buena atención"</div>
+            <div class="ref-item">Ejemplo: "Entrega rápida y confiable"</div>
+        </div>
+    </div>
+</body>
+</html>
